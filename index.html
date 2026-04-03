@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Growth Kriya | Content Creation</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            pageBg: '#F4F4F4',
+            darkBox: '#1C2228',
+            buttonBg: '#323841',
+            buttonHover: '#252B31',
+            darkText: '#1C2228',
+            mutedText: '#5E6670',
+            softBorder: '#D9DDE1',
+            lightText: '#F4F4F4',
+            whatsappGreen: '#25D366',
+          },
+          boxShadow: {
+            soft: '0 14px 40px rgba(0,0,0,0.08)',
+            darksoft: '0 18px 50px rgba(0,0,0,0.20)',
+            whatsapp: '0 14px 35px rgba(37, 211, 102, 0.35)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #F4F4F4;
+      color: #1C2228;
+    }
+
+    .glass-form {
+      background: rgba(244, 244, 244, 0.12);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(244, 244, 244, 0.18);
+      box-shadow: 0 18px 50px rgba(0,0,0,0.18);
+    }
+
+    .form-input {
+      width: 100%;
+      border: 1px solid rgba(244, 244, 244, 0.18);
+      background: rgba(244, 244, 244, 0.10);
+      color: #F4F4F4;
+      border-radius: 16px;
+      padding: 14px 16px;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    .form-input::placeholder {
+      color: rgba(244, 244, 244, 0.82);
+    }
+
+    .form-input:focus {
+      border-color: rgba(244, 244, 244, 0.38);
+      background: rgba(244, 244, 244, 0.14);
+      box-shadow: 0 0 0 4px rgba(244, 244, 244, 0.08);
+    }
+
+    .service-img {
+      transition: transform 0.45s ease;
+    }
+
+    .service-card:hover .service-img {
+      transform: scale(1.04);
+    }
+
+    .scroll-target {
+      scroll-margin-top: 120px;
+    }
+
+    .usp-item {
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.04);
+    }
+
+    .whatsapp-vertical {
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      letter-spacing: 0.08em;
+    }
+
+    @media (max-width: 768px) {
+      .scroll-target {
+        scroll-margin-top: 140px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-pageBg text-darkText overflow-x-hidden">
+
+  <!-- FLOATING WHATSAPP CTA -->
+<a
+  href="https://wa.me/919999883648?text=Hello%20Growth%20Kriya%2C%20I%20want%20to%20know%20more%20about%20your%20content%20creation%20services."
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Chat on WhatsApp"
+  class="fixed right-4 md:right-6 top-1/2 -translate-y-1/2 z-[70]"
+>
+  <div class="w-[56px] h-[56px] md:w-[62px] md:h-[62px] rounded-full bg-[#25D366] shadow-[0_14px_35px_rgba(37,211,102,0.35)] flex items-center justify-center hover:scale-110 transition duration-300">
+
+    <i class="fa-brands fa-whatsapp text-white text-[26px] md:text-[30px] leading-none"></i>
+
+  </div>
+</a>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-darkBox border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 lg:px-10">
+      <div class="min-h-[84px] flex flex-col md:flex-row md:items-center md:justify-between gap-4 py-4">
+
+        <!-- LEFT LOGO -->
+        <div class="flex items-center">
+          <img src="assets/images/logo.jpg" alt="Growth Kriya Logo" class="h-[32px] w-auto object-contain" />
+        </div>
+
+        <!-- RIGHT CONTACT -->
+        <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5">
+          <a href="tel:+919999883648" class="text-sm text-lightText/95 hover:text-lightText transition">
+            +91 99998 83648
+          </a>
+          <a href="mailto:info@growthkriya.com" class="text-sm text-lightText/95 hover:text-lightText transition">
+            info@growthkriya.com
+          </a>
+          <a href="#footer-form" class="inline-flex items-center justify-center rounded-full bg-buttonBg hover:bg-buttonHover text-lightText px-5 py-2.5 text-sm font-semibold transition">
+            Get Consultation
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden bg-darkBox">
+    <div class="absolute inset-0 opacity-[0.06] bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)] bg-[size:42px_42px]"></div>
+
+    <div class="max-w-7xl mx-auto px-5 md:px-8 lg:px-10 py-16 md:py-24 lg:py-28 relative z-10">
+      <div class="grid lg:grid-cols-[1.1fr_0.9fr] gap-10 items-center">
+
+        <!-- HERO LEFT -->
+        <div data-aos="fade-right" data-aos-duration="900">
+          <p class="inline-flex items-center rounded-full border border-white/12 bg-white/5 px-4 py-2 text-[11px] uppercase tracking-[0.28em] text-white/75">
+            Creative Storytelling • Brand Voice • Content Strategy
+          </p>
+
+          <h1 class="mt-6 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-lightText">
+            Unleashing Your Brand’s Voice with
+            <span class="text-white/80">Creative Storytelling</span>
+          </h1>
+
+          <p class="mt-6 text-base sm:text-lg leading-8 text-white/85 max-w-3xl">
+            At <span class="font-semibold text-lightText">Growth Kriya</span>, we understand that your brand is more than just a logo.
+            It is a story waiting to be told. We create strong, strategic content that connects with your audience
+            on an emotional level and helps your brand stand apart.
+          </p>
+
+          <div class="mt-8 grid sm:grid-cols-2 gap-4 max-w-2xl">
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-5" data-aos="fade-up" data-aos-delay="100">
+              <h3 class="text-lg font-bold text-lightText">15+ Years of Experience</h3>
+              <p class="mt-2 text-sm leading-7 text-white">
+                Trusted creative and advertising support for brands across PAN-India.
+              </p>
+            </div>
+
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-5" data-aos="fade-up" data-aos-delay="180">
+              <h3 class="text-lg font-bold text-lightText">One-Stop Content Partner</h3>
+              <p class="mt-2 text-sm leading-7 text-white">
+                Website content, blogs, social media, ad copy, and video scripting under one roof.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="#services" class="inline-flex items-center justify-center rounded-full bg-buttonBg hover:bg-buttonHover text-lightText px-6 py-3.5 text-sm font-semibold transition">
+              Explore Services
+            </a>
+            <a href="#footer-form" class="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/5 hover:bg-white/10 text-lightText px-6 py-3.5 text-sm font-semibold transition">
+              Talk To Our Team
+            </a>
+          </div>
+        </div>
+
+        <!-- HERO FORM -->
+        <div id="hero-form" data-aos="fade-left" data-aos-duration="900">
+          <div class="glass-form rounded-[30px] p-5 sm:p-7 lg:p-8">
+            <p class="text-xs uppercase tracking-[0.28em] text-white/75">Free Consultation</p>
+            <h2 class="mt-3 text-2xl sm:text-3xl font-bold text-lightText">Tell Us About Your Requirement</h2>
+            <p class="mt-3 text-sm leading-7 text-white/82">
+              Fill in the details and our team will connect with a customized content creation plan.
+            </p>
+
+<form class="mt-6 space-y-4 ajax-form" action="mailer.php" method="POST" novalidate>
+  <input type="hidden" name="form_type" value="Hero Form" />
+
+  <div>
+    <input type="text" name="name" class="form-input" placeholder="Your Name *" />
+    <p class="form-error text-red-400 text-sm mt-2 hidden"></p>
+  </div>
+
+  <div>
+    <input type="tel" name="phone" class="form-input" placeholder="Phone Number *" maxlength="10" />
+    <p class="form-error text-red-400 text-sm mt-2 hidden"></p>
+  </div>
+
+  <div>
+    <input type="email" name="email" class="form-input" placeholder="Email Address *" />
+    <p class="form-error text-red-400 text-sm mt-2 hidden"></p>
+  </div>
+
+  <div>
+    <textarea rows="6" maxlength="250" name="message" class="form-input resize-none" placeholder="Tell us about your needs (max 250 words)"></textarea>
+    <p class="form-error text-red-400 text-sm mt-2 hidden"></p>
+  </div>
+
+  <p class="form-success text-green-400 text-sm font-medium hidden"></p>
+  <p class="form-submit-error text-red-400 text-sm font-medium hidden"></p>
+
+  <button type="submit" class="submit-btn w-full rounded-2xl bg-buttonBg hover:bg-buttonHover text-lightText py-4 text-sm font-bold uppercase tracking-[0.16em] transition">
+    Submit Inquiry
+  </button>
+</form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-16 md:py-20 bg-pageBg">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 lg:px-10">
+      <div data-aos="fade-up">
+        <p class="text-xs uppercase tracking-[0.28em] text-mutedText">Our Services</p>
+        <h2 class="mt-3 text-3xl sm:text-4xl font-bold text-darkText">Creative Services & Content Creation Expertise</h2>
+        <p class="mt-4 max-w-3xl text-base leading-8 text-mutedText">
+          Below are the service cards with image on the left and details on the right, just like you wanted.
+        </p>
+      </div>
+
+      <div class="mt-12 grid xl:grid-cols-2 gap-6">
+
+        <div class="service-card rounded-[30px] overflow-hidden bg-darkBox shadow-darksoft" data-aos="fade-up" data-aos-delay="50">
+          <div class="grid md:grid-cols-[220px_1fr]">
+            <div class="min-h-[220px] overflow-hidden bg-white/5">
+              <img src="assets/images/11.png" alt="Brand Voice Development" class="service-img w-full h-full object-cover" />
+            </div>
+            <div class="p-6 md:p-7">
+              <p class="text-xs uppercase tracking-[0.28em] text-white/55">01</p>
+              <h3 class="mt-2 text-2xl font-bold text-lightText">Brand Voice Development</h3>
+              <p class="mt-4 text-sm leading-7 text-white/85">
+                We define your brand personality and craft a unique voice that makes your business memorable.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card rounded-[30px] overflow-hidden bg-darkBox shadow-darksoft" data-aos="fade-up" data-aos-delay="100">
+          <div class="grid md:grid-cols-[220px_1fr]">
+            <div class="min-h-[220px] overflow-hidden bg-white/5">
+              <img src="assets/images/22.png" alt="Website Content Creation" class="service-img w-full h-full object-cover" />
+            </div>
+            <div class="p-6 md:p-7">
+              <p class="text-xs uppercase tracking-[0.28em] text-white/55">02</p>
+              <h3 class="mt-2 text-2xl font-bold text-lightText">Website Content Creation</h3>
+              <p class="mt-4 text-sm leading-7 text-white/85">
+                Landing pages, product pages, and website copy built to inform, engage, and convert.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card rounded-[30px] overflow-hidden bg-darkBox shadow-darksoft" data-aos="fade-up" data-aos-delay="150">
+          <div class="grid md:grid-cols-[220px_1fr]">
+            <div class="min-h-[220px] overflow-hidden bg-white/5">
+              <img src="assets/images/33.png" alt="Blog Writing & Content Marketing" class="service-img w-full h-full object-cover" />
+            </div>
+            <div class="p-6 md:p-7">
+              <p class="text-xs uppercase tracking-[0.28em] text-white/55">03</p>
+              <h3 class="mt-2 text-2xl font-bold text-lightText">Blog Writing & Content Marketing</h3>
+              <p class="mt-4 text-sm leading-7 text-white/85">
+                High-value blogs, articles, and white papers that position your brand as a thought leader.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card rounded-[30px] overflow-hidden bg-darkBox shadow-darksoft" data-aos="fade-up" data-aos-delay="200">
+          <div class="grid md:grid-cols-[220px_1fr]">
+            <div class="min-h-[220px] overflow-hidden bg-white/5">
+              <img src="assets/images/44.png" alt="Social Media Content Creation" class="service-img w-full h-full object-cover" />
+            </div>
+            <div class="p-6 md:p-7">
+              <p class="text-xs uppercase tracking-[0.28em] text-white/55">04</p>
+              <h3 class="mt-2 text-2xl font-bold text-lightText">Social Media Content Creation</h3>
+              <p class="mt-4 text-sm leading-7 text-white/85">
+                Scroll-stopping social posts and creatives that spark engagement and build loyalty.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card rounded-[30px] overflow-hidden bg-darkBox shadow-darksoft" data-aos="fade-up" data-aos-delay="250">
+          <div class="grid md:grid-cols-[220px_1fr]">
+            <div class="min-h-[220px] overflow-hidden bg-white/5">
+              <img src="assets/images/55.png" alt="Video Scriptwriting & Production" class="service-img w-full h-full object-cover" />
+            </div>
+            <div class="p-6 md:p-7">
+              <p class="text-xs uppercase tracking-[0.28em] text-white/55">05</p>
+              <h3 class="mt-2 text-2xl font-bold text-lightText">Video Scriptwriting & Production</h3>
+              <p class="mt-4 text-sm leading-7 text-white/85">
+                Strong concepts, compelling scripts, and impactful brand storytelling through video.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card rounded-[30px] overflow-hidden bg-darkBox shadow-darksoft" data-aos="fade-up" data-aos-delay="300">
+          <div class="grid md:grid-cols-[220px_1fr]">
+            <div class="min-h-[220px] overflow-hidden bg-white/5">
+              <img src="assets/images/66.png" alt="Print & Digital Ad Copywriting" class="service-img w-full h-full object-cover" />
+            </div>
+            <div class="p-6 md:p-7">
+              <p class="text-xs uppercase tracking-[0.28em] text-white/55">06</p>
+              <h3 class="mt-2 text-2xl font-bold text-lightText">Print & Digital Ad Copywriting</h3>
+              <p class="mt-4 text-sm leading-7 text-white/85">
+                Persuasive ad copy tailored for both print and digital campaigns that drive response.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BLOCK -->
+  <section class="py-8 md:py-12 bg-pageBg">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 lg:px-10 space-y-8">
+
+      <!-- CTA CARD -->
+      <div class="rounded-[32px] bg-darkBox p-8 md:p-10 shadow-darksoft" data-aos="zoom-in">
+        <div class="grid lg:grid-cols-[1fr_auto] gap-6 items-center">
+          <div>
+            <p class="text-xs uppercase tracking-[0.28em] text-white/70">Ready To Unleash Your Brand Story?</p>
+            <h2 class="mt-3 text-3xl md:text-4xl font-bold text-lightText">
+              Let’s Build Content That Connects And Converts
+            </h2>
+            <p class="mt-4 text-white/90 leading-8 max-w-3xl">
+              Growth Kriya helps brands create meaningful stories that strengthen identity and improve marketing.
+            </p>
+          </div>
+          <div>
+            <a href="#footer-form" class="inline-flex items-center justify-center rounded-full bg-buttonBg hover:bg-buttonHover text-lightText px-7 py-4 text-sm font-bold uppercase tracking-[0.16em] transition">
+              Contact Us Today
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- USP CARD MOVED HERE-->
+      <div class="rounded-[32px] bg-darkBox p-8 md:p-10 shadow-darksoft" data-aos="fade-up">
+        <div class="grid lg:grid-cols-[0.9fr_1.1fr] gap-8 items-center">
+          <div>
+            <p class="text-xs uppercase tracking-[0.28em] text-white/70">What Makes Us Different</p>
+            <h3 class="mt-3 text-3xl md:text-4xl font-bold text-lightText">Why Growth Kriya?</h3>
+            <p class="mt-4 text-sm md:text-base leading-8 text-white max-w-2xl">
+              We combine creative thinking, brand understanding, and execution strength to build content that actually moves people and supports business growth.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="usp-item rounded-2xl p-4">
+              <h4 class="text-base font-semibold text-lightText">End-to-End Content Solutions</h4>
+              <p class="mt-2 text-sm leading-6 text-white/85">
+                From strategy to execution, everything is handled under one roof.
+              </p>
+            </div>
+
+            <div class="usp-item rounded-2xl p-4">
+              <h4 class="text-base font-semibold text-lightText">Strategy-Driven Creativity</h4>
+              <p class="mt-2 text-sm leading-6 text-white/85">
+                Every piece of content is aligned with your brand and business objective.
+              </p>
+            </div>
+
+            <div class="usp-item rounded-2xl p-4">
+              <h4 class="text-base font-semibold text-lightText">Multi-Platform Content Expertise</h4>
+              <p class="mt-2 text-sm leading-6 text-white/85">
+                Web, social media, ad copy, blogs, and scripts — all in one creative flow.
+              </p>
+            </div>
+
+            <div class="usp-item rounded-2xl p-4">
+              <h4 class="text-base font-semibold text-lightText">Content That Converts</h4>
+              <p class="mt-2 text-sm leading-6 text-white/85">
+                Not just visually strong, but built to engage, persuade, and perform.
+              </p>
+            </div>
+
+            <div class="usp-item rounded-2xl p-4">
+              <h4 class="text-base font-semibold text-lightText">Pan-India Brand Experience</h4>
+              <p class="mt-2 text-sm leading-6 text-white/85">
+                A wide understanding of markets, audiences, and communication styles.
+              </p>
+            </div>
+
+            <div class="usp-item rounded-2xl p-4">
+              <h4 class="text-base font-semibold text-lightText">Fast & Reliable Execution</h4>
+              <p class="mt-2 text-sm leading-6 text-white/85">
+                Quick turnaround, smooth coordination, and strong creative consistency.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="pt-10 pb-6 bg-pageBg">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 lg:px-10">
+      <div class="grid xl:grid-cols-[0.8fr_1.2fr] gap-8 items-start">
+
+        <!-- LEFT -->
+        <div data-aos="fade-up">
+          <p class="text-xs uppercase tracking-[0.28em] text-mutedText">Contact Details</p>
+          <h3 class="mt-3 text-2xl font-bold text-darkText">Growth Kriya</h3>
+          <p class="mt-5 text-sm leading-7 text-mutedText">
+            Helping brands develop a stronger voice through strategic content creation and storytelling.
+          </p>
+
+          <div class="mt-5 space-y-4 text-sm">
+            <p class="text-mutedText">
+              <span class="font-semibold text-darkText">Email:</span><br>
+              <a href="mailto:info@growthkriya.com" class="hover:text-darkText transition">info@growthkriya.com</a>
+            </p>
+            <p class="text-mutedText">
+              <span class="font-semibold text-darkText">Phone:</span><br>
+              <a href="tel:+919999883648" class="hover:text-darkText transition">+91 99998 83648</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- NORMAL FOOTER FORM -->
+        <div id="footer-form" class="scroll-target" data-aos="fade-up" data-aos-delay="100">
+          <div class="rounded-[32px] bg-darkBox p-6 sm:p-8 shadow-darksoft">
+            <p class="text-xs uppercase tracking-[0.28em] text-white/70">Free Consultation Form</p>
+            <h3 class="mt-3 text-3xl font-bold text-lightText">Let’s Talk About Your Project</h3>
+            <p class="mt-4 text-sm leading-7 text-white/90">
+              Fill out the form and our team will get in touch with the right content solution for your brand.
+            </p>
+
+<form class="mt-8 grid md:grid-cols-2 gap-4 ajax-form" action="mailer.php" method="POST" novalidate>
+  <input type="hidden" name="form_type" value="Footer Form" />
+
+  <div>
+    <input type="text" name="name" class="form-input" placeholder="Your Name *" />
+    <p class="form-error text-red-400 text-sm mt-2 hidden"></p>
+  </div>
+
+  <div>
+    <input type="tel" name="phone" class="form-input" placeholder="Phone Number *" maxlength="10" />
+    <p class="form-error text-red-400 text-sm mt-2 hidden"></p>
+  </div>
+
+  <div class="md:col-span-2">
+    <input type="email" name="email" class="form-input" placeholder="Email Address *" />
+    <p class="form-error text-red-400 text-sm mt-2 hidden"></p>
+  </div>
+
+  <div class="md:col-span-2">
+    <textarea rows="7" maxlength="250" name="message" class="form-input resize-none" placeholder="Tell us about your requirement (max 250 words)"></textarea>
+    <p class="form-error text-red-400 text-sm mt-2 hidden"></p>
+  </div>
+
+  <div class="md:col-span-2">
+    <p class="form-success text-green-400 text-sm font-medium hidden mb-3"></p>
+    <p class="form-submit-error text-red-400 text-sm font-medium hidden mb-3"></p>
+
+    <button type="submit" class="submit-btn w-full sm:w-auto rounded-2xl bg-buttonBg hover:bg-buttonHover text-lightText px-8 py-4 text-sm font-bold uppercase tracking-[0.16em] transition">
+      Submit Now
+    </button>
+  </div>
+</form>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-softBorder flex flex-col md:flex-row gap-3 md:items-center md:justify-between text-xs text-mutedText">
+        <p>© 2026 Growth Kriya. All rights reserved.</p>
+        <p>Content Creation Landing Page</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 900,
+      once: false,
+      mirror: true,
+      offset: 70
+    });
+  </script>
+  <script>
+  const forms = document.querySelectorAll('.ajax-form');
+
+  forms.forEach((form) => {
+    const nameInput = form.querySelector('[name="name"]');
+    const phoneInput = form.querySelector('[name="phone"]');
+    const emailInput = form.querySelector('[name="email"]');
+    const messageInput = form.querySelector('[name="message"]');
+    const submitBtn = form.querySelector('.submit-btn');
+    const successMsg = form.querySelector('.form-success');
+    const submitErrorMsg = form.querySelector('.form-submit-error');
+
+    const getErrorEl = (input) => input.parentElement.querySelector('.form-error');
+
+    const showError = (input, message) => {
+      const errorEl = getErrorEl(input);
+      input.classList.add('border-red-400');
+      errorEl.textContent = message;
+      errorEl.classList.remove('hidden');
+    };
+
+    const clearError = (input) => {
+      const errorEl = getErrorEl(input);
+      input.classList.remove('border-red-400');
+      errorEl.textContent = '';
+      errorEl.classList.add('hidden');
+    };
+
+    const validateName = () => {
+      const value = nameInput.value.trim();
+      if (value === '') {
+        showError(nameInput, 'Please enter your name.');
+        return false;
+      }
+      clearError(nameInput);
+      return true;
+    };
+
+    const validatePhone = () => {
+      const value = phoneInput.value.trim();
+      const phoneRegex = /^[0-9]{10}$/;
+
+      if (value === '') {
+        showError(phoneInput, 'Please enter your phone number.');
+        return false;
+      }
+      if (!phoneRegex.test(value)) {
+        showError(phoneInput, 'Phone number must be exactly 10 digits.');
+        return false;
+      }
+      clearError(phoneInput);
+      return true;
+    };
+
+    const validateEmail = () => {
+      const value = emailInput.value.trim().toLowerCase();
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      if (value === '') {
+        showError(emailInput, 'Please enter your email address.');
+        return false;
+      }
+      if (!emailRegex.test(value)) {
+        showError(emailInput, 'Please enter a valid email address.');
+        return false;
+      }
+      clearError(emailInput);
+      return true;
+    };
+
+    const validateMessage = () => {
+      const value = messageInput.value.trim();
+      if (value === '') {
+        showError(messageInput, 'Please enter your requirement.');
+        return false;
+      }
+      clearError(messageInput);
+      return true;
+    };
+
+    nameInput.addEventListener('input', validateName);
+    phoneInput.addEventListener('input', () => {
+      phoneInput.value = phoneInput.value.replace(/\D/g, '').slice(0, 10);
+      validatePhone();
+    });
+    emailInput.addEventListener('input', validateEmail);
+    messageInput.addEventListener('input', validateMessage);
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      successMsg.classList.add('hidden');
+      successMsg.textContent = '';
+      submitErrorMsg.classList.add('hidden');
+      submitErrorMsg.textContent = '';
+
+      const isNameValid = validateName();
+      const isPhoneValid = validatePhone();
+      const isEmailValid = validateEmail();
+      const isMessageValid = validateMessage();
+
+      if (!isNameValid || !isPhoneValid || !isEmailValid || !isMessageValid) {
+        return;
+      }
+
+      const formData = new FormData(form);
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Submitting...';
+
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: formData
+        });
+
+        const result = await response.text();
+
+        if (result.trim() === 'success') {
+          successMsg.textContent = 'Submitted successfully.';
+          successMsg.classList.remove('hidden');
+          form.reset();
+
+          [nameInput, phoneInput, emailInput, messageInput].forEach((input) => {
+            clearError(input);
+          });
+        } else {
+          submitErrorMsg.textContent = result || 'Something went wrong. Please try again.';
+          submitErrorMsg.classList.remove('hidden');
+        }
+      } catch (error) {
+        submitErrorMsg.textContent = 'Something went wrong. Please try again.';
+        submitErrorMsg.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = form.querySelector('[name="form_type"]').value === 'Hero Form'
+          ? 'Submit Inquiry'
+          : 'Submit Now';
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
